@@ -1,0 +1,8 @@
+[project]
+name = "redis-playground"
+version = "0.1.0"
+description = "Hands-on Redis data structures and System Design interview labs"
+requires-python = ">=3.11"
+dependencies = [
+    "redis>=5.2.0",
+]
