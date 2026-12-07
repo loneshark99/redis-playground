@@ -22,7 +22,7 @@ Open **RedisInsight** at `http://localhost:8001` after running each lab to visua
 ## Suggested 3-Evening Study Plan
 
 ### Evening 1 — CLI Warm-Up + Core Caching & Rate Limiting
-Spend 30 minutes in `redis-cli` trying raw commands (`SET`, `EXPIRE`, `TTL`, `INCR`, `ZADD`, `HSET`, `OBJECT ENCODING`, `MEMORY USAGE`, `SCAN`), then run:
+Start with the full guided CLI walkthrough in [`labs/00_redis_cli_warmup.md`](labs/00_redis_cli_warmup.md) (covers `SET`, `EXPIRE`, `TTL`, `INCR`, `ZADD`, `HSET`, `HEXPIRE`, `OBJECT ENCODING`, `MEMORY USAGE`, `SCAN`, `WATCH`/`MULTI`, inline `EVAL`, plus an 8-question self-check quiz), then run:
 1. `labs/01_strings_cache_lock_ratelimit.py` — Cache-aside, Distributed Lock (`SET NX PX` + Lua unlock), Fixed-window rate limiter.
 2. `labs/02_sorted_sets_leaderboard_sliding_window.py` — Real-time leaderboard + atomic Sliding-window rate limiter (Lua + `ZSET`).
 3. `labs/03_hashes_sessions_cart.py` — Session/cart partial updates + `MEMORY USAGE` comparison vs JSON strings.
