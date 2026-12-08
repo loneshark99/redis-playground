@@ -11,9 +11,14 @@ docker compose up -d
 # 2. Warm up with raw redis-cli
 docker exec -it redis-lab redis-cli
 
-# 3. Run any lab using the local venv
+# 3. Run any lab using Python OR C# (.NET 8)
 .venv/bin/python labs/01_strings_cache_lock_ratelimit.py
+
+# Or run the C# (.NET 8 + StackExchange.Redis) version:
+cd csharp && dotnet run -- lab01   # or `dotnet run -- labs` to run all 6
 ```
+
+> **Languages:** All 6 labs and experiments are available in both **Python** (`labs/`, `experiments/`) and **C# (.NET 8)** ([`csharp/`](csharp/README.md)).
 
 Open **RedisInsight** at `http://localhost:8001` after running each lab to visually inspect keys, TTLs, encodings, and memory usage.
 
